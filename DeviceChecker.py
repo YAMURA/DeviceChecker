@@ -45,8 +45,9 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 BOT_TOKEN = "8692114721:AAHPrEcARioZVfkt4NqnxzGF395HyFMlmoo"
 ADMIN_ID = 8477982865
 
-MAX_FILE_SIZE = None
-MAX_LINES = None
+# Telegram bot upload limits / free-access quota
+MAX_FILE_SIZE = 20 * 1024 * 1024   # 20 MB (Telegram bot document limit)
+MAX_LINES = 100_000                # hard cap on lines per upload
 MAX_WORKERS = 150
 DEFAULT_WORKERS = 50
 PROGRESS_UPDATE_INTERVAL = 2
